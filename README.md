@@ -37,21 +37,21 @@ project-root/
 1. **Clone the repository**:
 
 ```powershell
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/ToukirAhamedPigeon/multi_tool_ai_agent.git
+cd multi_tool_ai_agent
 
 2. Create a virtual environment:
 
-3. python -m venv venv
+ python -m venv venv
 .\venv\Scripts\Activate.ps1
 
 
-4. Install dependencies:
+3. Install dependencies:
 
-5. pip install pandas numpy matplotlib seaborn requests beautifulsoup4
+ pip install pandas numpy matplotlib seaborn requests beautifulsoup4
 
 
-6. Place datasets in data/ folder:
+4. Place datasets in data/ folder:
 
 heart.csv
 
@@ -59,12 +59,12 @@ cancer.csv
 
 diabetes.csv
 
-Run the agent:
+5. Run the agent:
 
 python src\main.py
 
 
-This will:
+6. This will:
 
 Load CSVs
 
