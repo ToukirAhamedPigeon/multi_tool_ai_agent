@@ -1,0 +1,98 @@
+# Multi-Tool AI Agent for Medical Datasets
+
+This project implements a **Multi-Tool AI Agent** that can:
+
+1. Answer **data-specific queries** from three medical datasets:
+   - Heart Disease
+   - Cancer
+   - Diabetes
+2. Answer **general medical questions** using a web search tool (Wikipedia fallback or SerpAPI).
+
+---
+
+## Project Structure
+
+
+project-root/
+│
+├─ data/ # CSV datasets
+│ ├─ heart.csv
+│ ├─ cancer.csv
+│ └─ diabetes.csv
+│
+├─ dbs/ # SQLite DBs created from CSVs
+├─ output/ # Saved DBs for download
+├─ src/ # Python source code
+│ ├─ main.py
+│ ├─ db_tools.py
+│ ├─ web_tool.py
+│ └─ main_agent.py
+├─ .gitignore
+└─ README.md
+
+---
+
+## Setup Instructions (Windows PowerShell)
+
+1. **Clone the repository**:
+
+```powershell
+git clone <your-repo-url>
+cd <your-repo-folder>
+
+2. Create a virtual environment:
+
+3. python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+
+4. Install dependencies:
+
+5. pip install pandas numpy matplotlib seaborn requests beautifulsoup4
+
+
+6. Place datasets in data/ folder:
+
+heart.csv
+
+cancer.csv
+
+diabetes.csv
+
+Run the agent:
+
+python src\main.py
+
+
+This will:
+
+Load CSVs
+
+Convert to SQLite DBs (dbs/)
+
+Initialize Multi-Tool AI Agent
+
+Run example evaluation queries
+
+Save DBs to output/
+
+Example Queries
+agent.answer("How many patients are in the heart dataset?")
+agent.answer("What is the average age of diabetes patients?")
+agent.answer("What are the symptoms of diabetes?")
+agent.answer("How many rows are in the cancer dataset?")
+
+Notes
+
+The Web Tool defaults to Wikipedia scraping.
+
+You can optionally provide a SerpAPI key in MedicalWebSearchTool for more reliable search results.
+
+Agent safely handles numeric queries (count, average) on each dataset.
+
+Author
+
+Toukir Ahamed
+
+
+---

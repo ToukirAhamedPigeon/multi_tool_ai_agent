@@ -1,0 +1,26 @@
+# Python cache and env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# Colab output (optional)
+output/
+
+# Logs
+*.log
+
+# DS store
+.DS_Store
