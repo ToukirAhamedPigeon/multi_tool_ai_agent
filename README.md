@@ -76,19 +76,21 @@ Run example evaluation queries
 
 Save DBs to output/
 
-Example Queries
+7. Example Queries
 agent.answer("How many patients are in the heart dataset?")
 agent.answer("What is the average age of diabetes patients?")
 agent.answer("What are the symptoms of diabetes?")
 agent.answer("How many rows are in the cancer dataset?")
 
-Notes
+8. Notes
 
 The Web Tool defaults to Wikipedia scraping.
 
 You can optionally provide a SerpAPI key in MedicalWebSearchTool for more reliable search results.
 
 Agent safely handles numeric queries (count, average) on each dataset.
+
+Colab Link: https://colab.research.google.com/drive/1ZC3szUQLaH4z_zAjwRjdB7mwPon_04Vk?usp=sharing
 
 Author
 
